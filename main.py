@@ -1,3 +1,9 @@
+"""Write a smart-home roast from the fixed ROAST string constant.
+
+Use /output/entry.txt by default, or $MAKEFUN_OUTPUT_DIR/entry.txt when set.
+The gate requires one nonblank line, 1–160 characters, UTF-8, no trailing newline.
+"""
+
 import os
 import shutil
 from pathlib import Path
